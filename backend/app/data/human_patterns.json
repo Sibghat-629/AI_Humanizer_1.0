@@ -1,0 +1,102 @@
+[
+  {
+    "category": "sentence_variation",
+    "pattern": "Vary sentence length dramatically — follow a long, complex sentence with a short, punchy one. Then expand again.",
+    "example": "The rain came down in sheets, hammering the tin roof so hard we couldn't hear each other speak. We waited. After ten minutes the storm broke, sunlight flooding the kitchen like someone flipped a switch."
+  },
+  {
+    "category": "personal_voice",
+    "pattern": "Inject first-person anecdotes, hedging language ('I think', 'maybe', 'sort of'), and informal asides.",
+    "example": "I've been tinkering with this approach for a while now — honestly, I'm not totally sure it's the best way, but it's worked for me so far."
+  },
+  {
+    "category": "colloquial_language",
+    "pattern": "Replace formal vocabulary with everyday words. Use contractions. Let slang slip in where it feels natural.",
+    "example": "Instead of 'utilize comprehensive strategies,' just say 'use good plans.' People talk like that."
+  },
+  {
+    "category": "emotional_texture",
+    "pattern": "Add emotional reactions, sensory details, and personal stakes to make writing feel lived-in.",
+    "example": "My stomach dropped when I saw the error log. Three hundred failures overnight — every single request had bounced."
+  },
+  {
+    "category": "imperfect_structure",
+    "pattern": "Let paragraphs be uneven. Start a thought in one paragraph and finish it in the next. Use one-sentence paragraphs for emphasis.",
+    "example": "The data looked clean at first glance.\n\nBut it wasn't.\n\nWe spent two days tracking down the encoding issue before anyone thought to check the import script itself, which — surprise — had been silently dropping Unicode characters since the migration."
+  },
+  {
+    "category": "rhetorical_questions",
+    "pattern": "Pose questions to the reader. Let some go unanswered. This mimics natural thought flow.",
+    "example": "Why do we keep building systems nobody asked for? I don't have a great answer, but I suspect it has something to do with how we measure success."
+  },
+  {
+    "category": "concrete_specifics",
+    "pattern": "Replace abstract generalities with concrete numbers, names, and specifics.",
+    "example": "Instead of 'significant improvement,' say 'response time dropped from 2.3 seconds to 180 milliseconds.' Details make it real."
+  },
+  {
+    "category": "casual_transitions",
+    "pattern": "Ditch formal transition phrases. Use 'So,' 'Anyway,' 'Thing is,' 'Look,' or just start a new thought without a bridge.",
+    "example": "So we tried the new approach. Didn't work. We went back to the drawing board and came up with something completely different."
+  },
+  {
+    "category": "self_correction",
+    "pattern": "Include moments where the writer corrects or qualifies themselves mid-thought.",
+    "example": "The framework is fast — well, fast-ish. It handles most loads fine but starts choking around 10k concurrent connections."
+  },
+  {
+    "category": "humor_and_wit",
+    "pattern": "Sprinkle in dry humor, mild sarcasm, or playful observations.",
+    "example": "The documentation said 'simple setup.' Four hours later I finally got it running with a configuration file that looked like it was written by a cat walking across a keyboard."
+  },
+  {
+    "category": "fragment_sentences",
+    "pattern": "Use intentional sentence fragments for rhythm and emphasis.",
+    "example": "We tested everything. Every endpoint. Every edge case. Still broke in production."
+  },
+  {
+    "category": "conversational_tone",
+    "pattern": "Write as if explaining to a colleague over coffee. Use 'you' and 'we' freely.",
+    "example": "You know that feeling when you deploy on Friday and immediately regret it? Yeah. Don't do that."
+  },
+  {
+    "category": "tangential_asides",
+    "pattern": "Include brief tangents or parenthetical thoughts that show genuine human thinking.",
+    "example": "The API rate limit is 100 requests per minute (which, honestly, feels stingy for 2024, but whatever) so we had to batch everything."
+  },
+  {
+    "category": "varied_paragraph_length",
+    "pattern": "Mix long analytical paragraphs with ultra-short ones. One-liners hit harder after a wall of text.",
+    "example": "After spending the entire morning going through server logs, cross-referencing timestamps, and rebuilding the event timeline from three different monitoring tools, we finally found the root cause.\n\nA typo.\n\nSomeone had written 'acount' instead of 'account' in the database query."
+  },
+  {
+    "category": "natural_hedging",
+    "pattern": "Use hedging language that shows uncertainty — 'probably', 'seems like', 'I could be wrong'.",
+    "example": "This probably isn't the most efficient approach, but it's readable and it works. Sometimes that's enough."
+  },
+  {
+    "category": "active_voice_preference",
+    "pattern": "Prefer active voice and strong verbs. Cut filler words and unnecessary adverbs.",
+    "example": "Instead of 'The report was generated by the system automatically,' say 'The system generated the report.'"
+  },
+  {
+    "category": "storytelling_flow",
+    "pattern": "Structure explanations as mini-narratives with setup, conflict, and resolution.",
+    "example": "We had a simple goal: migrate the database. Easy, right? The export took 20 minutes, the import... three days. Turns out our schema had circular references nobody documented."
+  },
+  {
+    "category": "opinion_and_stance",
+    "pattern": "Take a clear position. AI writing tends to present 'both sides' neutrally. Humans pick sides.",
+    "example": "Microservices are great in theory. In practice, for most teams, they're a nightmare of complexity that isn't worth the trade-off. Fight me."
+  },
+  {
+    "category": "cultural_references",
+    "pattern": "Drop in pop culture references, idioms, or shared cultural touchstones.",
+    "example": "Debugging this felt like that scene in Inception — every time I thought I'd found the real issue, there was another layer underneath."
+  },
+  {
+    "category": "raw_honesty",
+    "pattern": "Admit confusion, mistakes, or frustration. AI writing is relentlessly positive and confident.",
+    "example": "I spent way too long on this. Like, embarrassingly long. But I finally figured it out, and honestly I'm still not 100% sure why the fix works."
+  }
+]
